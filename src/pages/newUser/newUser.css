@@ -1,0 +1,156 @@
+.newUser {
+  padding: 40px 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+  background-color: #f9f9f9;
+}
+
+.newUserTitle {
+  font-size: 28px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 40px;
+  text-align: left;
+}
+
+.newUserForm {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 60px;
+  align-items: start;
+}
+
+/* Avatar Section */
+.newUserLeft {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.newUserImageLabel {
+  font-size: 16px;
+  font-weight: 500;
+  color: #555;
+}
+
+.newUserImageWrapper {
+  width: 240px;
+  height: 240px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  position: relative;
+  cursor: pointer;
+}
+
+.newUserImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.newUserImageOverlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  color: white;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.newUserImageWrapper:hover .newUserImageOverlay {
+  opacity: 1;
+}
+
+.newUserImageInput {
+  display: none;
+}
+
+/* Form Fields */
+.newUserRight {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  align-content: start;
+}
+
+.newUserItem {
+  display: flex;
+  flex-direction: column;
+}
+
+.newUserItem label {
+  font-size: 15px;
+  font-weight: 500;
+  color: #555;
+  margin-bottom: 8px;
+}
+
+.newUserItem input,
+.newUserItem select {
+  padding: 14px 16px;
+  font-size: 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: white;
+}
+
+.newUserItem input:focus,
+.newUserItem select:focus {
+  outline: none;
+  border-color: #00b894;
+  box-shadow: 0 0 0 2px rgba(0, 184, 148, 0.1);
+}
+
+.newUserGender {
+  display: flex;
+  gap: 24px;
+  margin-top: 8px;
+}
+
+.newUserGender label {
+  font-size: 15px;
+  cursor: pointer;
+}
+
+/* Full width items */
+.fullWidth {
+  grid-column: 1 / -1;
+}
+
+/* Create Button */
+.newUserButton {
+  grid-column: 1 / -1;
+  justify-self: start;
+  padding: 14px 40px;
+  font-size: 16px;
+  font-weight: 600;
+  color: white;
+  background-color: #00b894;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.newUserButton:hover {
+  background-color: #009f7f;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .newUserForm {
+    grid-template-columns: 1fr;
+  }
+  .newUserRight {
+    grid-template-columns: 1fr;
+  }
+  .newUserImageWrapper {
+    width: 200px;
+    height: 200px;
+  }
+}

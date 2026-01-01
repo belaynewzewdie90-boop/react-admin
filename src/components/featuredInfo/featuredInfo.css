@@ -1,0 +1,12 @@
+.featured {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+.featuredItem {
+  flex: 1;
+  margin: 0px 20px;
+  padding: 30;
+  border-radius: 30px;
+  cursor: pointer;
+}

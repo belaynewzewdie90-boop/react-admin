@@ -1,0 +1,15 @@
+.home {
+  flex: 4;
+  padding: 20px;
+  background-color: #f5f5f5; /* Light background to make cards stand out */
+}
+
+.homeWidgets {
+  display: flex;
+  margin: 20px;
+}
+
+.homeWidgets {
+  display: flex;
+  margin: 20px;
+}

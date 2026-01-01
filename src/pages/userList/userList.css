@@ -1,0 +1,82 @@
+.userList {
+  flex: 4;
+  padding: 20px;
+}
+
+.userListTitleContainer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.userListTitle {
+  font-size: 28px;
+  font-weight: 600;
+  color: #333;
+}
+
+.userListAddButton {
+  padding: 10px 20px;
+  background-color: darkblue;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.userListAddButton:hover {
+  background-color: #0b3d91;
+}
+
+.userListUser {
+  display: flex;
+  align-items: center;
+}
+
+.userListImg {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 10px;
+}
+
+.userListAction {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.userListEdit {
+  border: none;
+  border-radius: 10px;
+  padding: 5px 10px;
+  background-color: #3bb077;
+  color: white;
+  cursor: pointer;
+}
+
+.userListDelete {
+  color: red;
+  cursor: pointer;
+  font-size: 22px !important;
+}
+
+.userListStatus {
+  padding: 5px 10px;
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+.userListStatus.active {
+  background-color: #e5faf2;
+  color: #3bb077;
+}
+
+.userListStatus.pending {
+  background-color: #ebf1fe;
+  color: #2a7ade;
+}
